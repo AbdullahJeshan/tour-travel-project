@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+
+    <!-- add the link of bootstrap fonts and icon -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/4c729db828.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    
+    <title>Tour and Travel Agency</title>
+  </head>
+  
+  <body>
+
+    <div class="header">
+        <div class="nav-bar-top">
+            <div class="container-fluid">
+                <div class="text-container">
+                    <div class="text-content">
+                        
+                       <p class="para_text"><span class="span_text"><i class="fa-solid fa-envelope"></i></span>Tourer@gmail.com</p>
+                       <p class="para_text"><span class="span_text"><i class="fa-solid fa-phone"></i></span>+8801712345678</p>
+                    </div>
+                        <div class="social-links">
+                           <i class="fa-brands icon-social fa-facebook"></i>
+                           <i class="fa-brands icon-social fa-instagram"></i>
+                           <i class="fa-brands icon-social fa-snapchat"></i>
+                           <i class="fa-brands icon-social fa-whatsapp"></i>
+                           <i class="fa-brands icon-social fa-linkedin-in"></i>
+                        </div>
+
+                           <div class="navbar-container">
+                               <!-- navibar bootstrap -->
+                               <nav class="navbar navbar-expand-lg">
+                                <div class="container-fluid">
+                                  <a class="navbar-brand" href="#">
+                                    <h3 class="heading-logo">Tour<span>er.</span></h3>
+                                  </a>
+                                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                  </button>
+                                  <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                                    <ul class="navbar-nav ms-auto">
+                                      <li class="nav-item">
+                                        <a class="nav-link" aria-current="page" href="dashboard.php">Dashboard</a>
+                                      </li>
+
+
+                                      <li class="nav-item">
+                                        <!-- <a class="nav-link" href="#">About</a> -->
+                                        <button id="goToAbout">About</button>
+
+    <script>
+        
+        document.getElementById('goToAbout').addEventListener('click', function() {
+            
+            document.querySelector('.about').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+
+</li>
+        <!-- service -->
+        <ul class="navbar-nav">
+            <li class="nav-item dropdown">
+                <button id="goToService" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Services</button>
+                <ul class="dropdown-menu" aria-labelledby="goToService">
+                    <li><a class="dropdown-item" href="service.php">Book Service</a></li>
+                    <li><a class="dropdown-item" href="viewservice.php">View Service </a></li>
+                    
+                </ul>
+            </li>
+        </ul>
+    
+        
+       
+    
+        <script>
+            
+            document.getElementById('goToService').addEventListener('click', function() {
+                
+                document.querySelector('.services').scrollIntoView({ behavior: 'smooth' });
+            });
+        </script>
+
+
+
+      <!-- package -->
+
+                 <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+            <button id="goToPackage" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Packages</button>
+            <ul class="dropdown-menu" aria-labelledby="goToPackage">
+                <li><a class="dropdown-item" href="package.php">Book Package</a></li>
+                <li><a class="dropdown-item" href="viewpackage.php">View Package </a></li>
+                
+            </ul>
+        </li>
+    </ul>
+
+    
+   
+
+    <script>
+
+        document.getElementById('goToPackage').addEventListener('click', function() {
+            
+            document.querySelector('.packages').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+
+        <!-- hotel -->
+                                  
+                                      <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Hotel
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                          <li><a class="dropdown-item" href="hotel.php">Book Hotel</a></li>
+                                          <li><a class="dropdown-item" href="viewhotel.php">View Hotel</a></li>
+                                         
+                                        </ul>
+                                      </li>
+                                     
+
+                                    
+
+                                      <li class="nav-item">
+                                        <a class="nav-link" href="contact.html">Contacts</a>
+                                      </li>
+
+                                      <li class="nav-item">
+                                        <a class="nav-link" href="login.php">Log Out</a>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </nav>
+
+                           </div>
+                </div>
+            </div>
+        </div>
+        <!-- navbar top finished -->
+        <div class="home-section">
+          <div class="container-fluid gx-0">
+            <!-- SLIDERS -->
+
+            <div id="carouselExample" class="carousel slide">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+
+                  <div class="home-content img-1">
+
+                    <div class="content-home">
+                      <h3 class="heading-home">LET US TAKE YOU TO YOUR</h3>
+                      <h2 class="heading-lg-home">DREAM DESTINATION</h2>
+                      <a href="#" class="btn-home">EXPLORE MORE</a>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="carousel-item">
+
+                  <div class="home-content img-2">
+
+                    <div class="content-home">
+                      <h3 class="heading-home">TOURS & TRAVEL</h3>
+                      <h2 class="heading-lg-home"> Discover The World Together</h2>
+                      <a href="#" class="btn-home">EXPLORE MORE</a>
+                    </div>
+
+                  </div>
+
+                </div>
+                
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span><i class="fa-solid icon-scroll fa-angles-left"></i></span>
+                
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span><i class="fa-solid icon-scroll fa-angles-right"></i></span>
+              </button>
+            </div>
+
+
+          </div>
+        </div>
+    </div>
+
+    <!-- header completed -->
+
+    <!-- <div class="selection">
+      <div class="selection_container">
+
+        <select class="countries boxes">
+          <option value="country0">Countries</option>
+          <option value="country0">Dubai</option>
+          <option value="country0">Thailand</option>
+          <option value="country0">Australia</option>
+          <option value="country0">Srilanka</option>
+          
+        </select>
+
+        <select class="destination boxes">
+          <option value="destination">Destinaiton</option>
+          <option value="country0">Destinaiton2</option>
+          <option value="country0">Destinaiton3</option>
+          <option value="country0">Destinaiton4</option>
+          <option value="country0">Destinaiton5</option>
+          
+        </select>
+        <select class="budget boxes">
+          <option value="destination">Budget</option>
+          <option value="country0">10000$</option>
+          <option value="country0">20000$</option>
+          <option value="country0">50000$</option>
+          <option value="country0">100000$</option>
+          
+        </select>
+
+        <select class="budget boxes">
+          <option value="destination">Duration</option>
+          <option value="country0">Duration2</option>
+          <option value="country0">Duration3</option>
+          <option value="country0">Duration4</option>
+          <option value="country0">Duration5</option>
+          
+        </select>
+
+        <a href="#" class="select-btn">Submit</a>
+      </div>
+    </div> -->
+    <section class="about">
+      <h2 class="heading-about"> ABOUT OUR TRAVEL AGENCY</h2>
+      <P class="para-about-details"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi consequatur quas error, sapiente modi placeat asperiores blanditiis repudiandae!</P>
+  
+      <div class="container about-us-content">
+            <div class="row">
+              <div class="col-lg-3 col-md-12">
+                  <div class="img-about">
+                      <img src = "image/6.jpg" class="img-fluid image-content" alt = "">
+                  </div>
+              </div>
+  
+              <div class="col-lg-6 col-md-12">
+                  <div class="content-about">
+                      <h4 class="heading-content"> About Us</h4>
+                      <p class="para-content-about"> consequatur dolores non perspiciatis nisi, dolores non perspiciatis nisi. Velit excepturi fuga vitawvelit excepturi fuga vitae voluptates, dolores non perspiciatis nisi, Veliexcepturui fuga vitease voluptatum odit molestiae sequi, recusandae, dolores non perspiciatis nisi. Velitexcepturi fuga vitae, dolor expedita qui quo id blanitiis inventore perferendis aspernatur consequunturmolestias dolores esse ab deserunt quae nulla autem porro repellendus nam asperiores placeat magnam. Eos, dolor quas dolorema d laudantium is nisi, dolores non perspiciatis nisi.Velits excepturi fugav consecteture laborum ab explicabo hic commodil</p>
+                  </div>
+              </div>
+  
+              <div class="col-lg-3 col-md-12">
+                  <div class="img-about">
+                      <img src = "image/7.jpg" class="img-fluid image-content" alt = "">
+                  </div>
+              </div>
+            </div>
+      </div>
+  </section>
+  
+  <!-- About us section completed -->
+  
+  <section class = "services">
+      <h4 class="heading_sm"> Services</h4>
+      <h2 class="heading_lg"> Travel & Tours Services</h2>
+       
+      <div class="container container-services">
+          <div class="row">
+              <div class="col-lg-3 col-md-6 px-lg-2 my-2">
+  
+                  <div class="content-services">
+                      <div class="img-container">
+                          <img src="image/3.jpg" class="img-service" alt="">
+                          
+                      </div>
+  
+                      <h3 class="heading-tour"> Different Countries</h3>
+                      <p class="para-tour"> Lorem ipsum dolor sit amet, adipisicing elit Eaquidem.</p>
+                      <a href="country.html" class="btn-service"> Read More</a>
+                  </div>
+              </div>
+  
+              <div class="col-lg-3 col-md-6 px-lg-2 my-2">
+  
+                  <div class="content-services">
+                      <div class="img-container">
+                          <img src="image/5.jpg" class="img-service" alt="">
+                      </div>
+  
+                      <h3 class="heading-tour"> Mountains Tours</h3>
+                      <p class="para-tour"> Lorem ipsum dolor sit amet, adipisicing elit Eaquidem.</p>
+                      <a href="mountain.html" class="btn-service"> Read More</a>
+                  </div>
+              </div>
+  
+              <div class="col-lg-3 col-md-6 px-lg-2">
+  
+                  <div class="content-services">
+                      <div class="img-container">
+                          <img src="image/1.jpg" class="img-service" alt="">
+                      </div>
+  
+                      <h3 class="heading-tour"> Travel Guide</h3>
+                      <p class="para-tour"> Lorem ipsum dolor sit amet, adipisicing elit Eaquidem.</p>
+                      <a href="tourguide.html" class="btn-service"> Read More</a>
+                  </div>
+              </div>
+  
+              <div class="col-lg-3 col-md-6 px-lg-2">
+  
+                  <div class="content-services">
+                      <div class="img-container">
+                          <img src="image/4.jpg" class="img-service" alt="">
+                      </div>
+  
+                      <h3 class="heading-tour"> Hotel Booking</h3>
+                      <p class="para-tour"> Lorem ipsum dolor sit amet, adipisicing elit Eaquidem.</p>
+                      <a href="hotel.html" class="btn-service"> Read More</a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+  
+  <!-- service section completed -->
+  
+  <section class="packages">
+  
+      <h4 class="heading_sm"> Packages</h4>
+      <h2 class="heading_lg"> Travel & Tours Services</h2>
+  
+      <div class="container-packages">
+          <div class="container">
+              <div class="row">
+                  <div class="col-lg-4 col-md-6">
+                      <div class="content-packages">
+  
+                          <div class="img-package">
+                              <img src = "image/6.jpg" class="image-package" alt="">
+  
+                          </div>
+                          <div class="content-packgae-container">
+                              <div class="details-package">
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-location-dot"></i></span> Paris</p>
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-calendar-days"></i></span> 3 Days</p>
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-users"></i></span> Paris</p>
+                              </div>
+  
+                              <h4 class="heading-content-package">Let's discover the world beautiful places together</h4>
+                              <hr>
+                              <div class="rating">
+                                  <p class="rate"><span class ="stars"> <i class="fa-solid fa-star"></i></span>5(250)</p>
+                                  <h4 class="price">$500</h4>
+                              </div>
+                          </div>
+  
+  
+                      </div>
+                  </div>
+  
+                  <div class="col-lg-4 col-md-6">
+                      <div class="content-packages">
+  
+                          <div class="img-package">
+                              <img src = "image/9.jpg" class="image-package" alt="">
+  
+                          </div>
+                          <div class="content-packgae-container">
+                              <div class="details-package">
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-location-dot"></i></span> Paris</p>
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-calendar-days"></i></span> 3 Days</p>
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-users"></i></span> Paris</p>
+                              </div>
+  
+                              <h4 class="heading-content-package">Let's discover the world beautiful places together</h4>
+                              <hr>
+                              <div class="rating">
+                                  <p class="rate"><span class ="stars"> <i class="fa-solid fa-star"></i></span>5(250)</p>
+                                  <h4 class="price">$500</h4>
+                              </div>
+                          </div>
+  
+  
+                      </div>
+                  </div>
+  
+                  <div class="col-lg-4 col-md-6">
+                      <div class="content-packages">
+  
+                          <div class="img-package">
+                              <img src = "image/8.jpg" class="image-package" alt="">
+  
+                          </div>
+                          <div class="content-packgae-container">
+                              <div class="details-package">
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-location-dot"></i></span> Paris</p>
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-calendar-days"></i></span> 3 Days</p>
+                                  <p class=" detail-text"> <span class="icon-detail"> <i class="fa-solid fa-users"></i></span> Paris</p>
+                              </div>
+  
+                              <h4 class="heading-content-package">Let's discover the world beautiful places together</h4>
+                              <hr>
+                              <div class="rating">
+                                  <p class="rate"><span class ="stars"> <i class="fa-solid fa-star"></i></span>5(250)</p>
+                                  <h4 class="price">$500</h4>
+                              </div>
+                          </div>
+  
+  
+                      </div>
+                  </div>
+  
+                  
+              </div>
+          </div>
+      </div>
+  </section>
+  
+  <!-- packages part finished -->
+  
+  <footer>
+    <div class="footer-container">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <h3 class="heading-logo footer-logo">Tour<span>er.</span></h3>
+                    <p class="footer-para">"Embark on unforgettable journeys with Tourer - Your Passport to Adventure! Discover the world's wonders, create lasting memories, and let us turn your travel dreams into reality. Wherever you go, go with all your heart, and let Tourer be your trusted companion on the road to extraordinary experiences. Bon voyage!"</p>
+                    <h5 class="heading-sm-footer">FOLLOW US</h5>
+
+                    <div class="social-links-footer">
+                        <i class="fa-brands icon-social-footer fa-facebook"></i>
+                        <i class="fa-brands icon-social-footer fa-snapchat"></i>
+                        <i class="fa-brands icon-social-footer fa-whatsapp"></i>
+                        <i class="fa-brands icon-social-footer fa-instagram"></i>
+                        <i class="fa-brands icon-social-footer fa-linkedin-in"></i>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+
+                    <div class="pages-footer">
+                        <h3 class="heading-pages">Pages Links</h3>
+                        <u1 class="'navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link footer-links" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link footer-links"  href="#">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link footer-links"  href="#">Tours</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link footer-links"  href="#">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link footer-links"  href="#">Packages</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link footer-links dropdown-toggle"  href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    FAQ
+                                </a>
+                                <u1 class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">About Us</a></li>
+                                    <li><a class="dropdown-item" href="#">Company</a></li>
+                                    <li><a class="dropdown-item" href="#">Experience</a></li>
+                                </u1>
+                            </li>
+                            <!-- <li class="nav-item">
+                                <a class="nav-link footer-links"  href="#">Blogs</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link footer-links"  href="#">Contact</a>
+                            </li> -->
+
+                        </u1>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <h3 class="heading-pages">Contact Us</h3>
+                    <p class="contact-footer">
+                        <span class="text-contact"><i class="fa-solid footer-icons fa-location-dot"></i>Uttara,Dhaka</span>
+                        <span class="text-contact"><i class="fa-solid footer-icons fa-envelope"></i>tourer@gmail.com</span>
+                        <span class="text-contact"><i class="fa-solid footer-icons fa-phone"></i>01711111111</span>
+                    </p>
+                </div>
+                    
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid gx-0">
+        <div class="footer-rights">
+            <p class="rights-para">Copyright © Tuorer.All Rights Reserved.</p>
+
+        </div>
+       
+    </div>
+</footer>
+    
+  </body>
+  <!-- jscript link -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+</html>
